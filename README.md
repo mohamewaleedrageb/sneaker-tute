@@ -1,17 +1,21 @@
-# test_project
+# 👟 Sneaker Store UI
 
-A new Flutter project.
+A simple Flutter UI project for a Sneaker Store application.
 
-## Getting Started
+This project was built as part of my Flutter learning journey to practice building clean and responsive user interfaces using Flutter and Dart.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- Modern Sneaker Store UI
+- Clean and responsive layout
+- Built with Flutter
+- Beginner-friendly project
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🛠️ Technologies Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+
+---
+
+⭐ Feel free to explore the project and share your feedback!
